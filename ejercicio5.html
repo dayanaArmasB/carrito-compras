@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+  <title>Catálogo de Productos</title>
+</head>
+<body>
+
+<header>
+    <h1>Catálogo de Productos</h1>
+  </header>
+
+  <main>
+    <section class="contenedor-productos">
+      <div class="producto" data-nombre="Laptop" data-precio="2500">
+        <img src="assets/cat-laptop-baratas.webp" alt="Laptop">
+        <h3>Laptop</h3>
+        <p>Precio: $2500</p>
+        <button class="agregar-carrito">Agregar al carrito</button>
+      </div>
+
+      <div class="producto" data-nombre="Mouse" data-precio="150">
+        <img src="assets/271309-300-300.webp" alt="Mouse">
+        <h3>Mouse</h3>
+        <p>Precio: $150</p>
+        <button class="agregar-carrito">Agregar al carrito</button>
+      </div>
+
+      <div class="producto" data-nombre="Teclado" data-precio="200">
+        <img src="assets/61+O1VNp1-L._AC_SL1500_.jpg" alt="Teclado">
+        <h3>Teclado</h3>
+        <p>Precio: $200</p>
+        <button class="agregar-carrito">Agregar al carrito</button>
+      </div>
+    </section>
+
+    <section id="carrito">
+      <h2>Carrito de compras</h2>
+      <ul id="lista-carrito"></ul>
+      <p id="total">Total: $0</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desarrollado por Dayana</p>
+  </footer>
+
+  <!-- Archivo JS -->
+  <script src="script.js"></script>
+</body>
+</html>
